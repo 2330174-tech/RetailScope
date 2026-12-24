@@ -1,0 +1,20 @@
+Metric,Value
+Total Orders,99441.0
+Delivered Orders,96478.0
+Cancelled Orders,625.0
+Delivery Rate (%),97.02
+Cancellation Rate (%),0.63
+Total Product Sales (BRL),13221498.11
+Total Freight (BRL),2198275.64
+Total Payments (BRL),15422461.77
+Average Order Value (BRL),159.83
+Total Units Sold,110197.0
+Unique Customers,96096.0
+Repeat Customers,2997.0
+Repeat Customer Rate (%),3.12
+Eligible Deliveries,96470.0
+On-Time Deliveries,89936.0
+Late Deliveries,6534.0
+On-Time Delivery Rate (%),93.23
+Late Delivery Rate (%),6.77
+Average Delivery Days,12.56
